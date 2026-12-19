@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Build output
+build/
+dist/
+
+# Local data (when FOCUS_EXE_DATA_DIR points inside the repo)
+*.db
+*.db-wal
+*.db-shm
+*.corrupt-*
+pending_sessions.json
+focus.log*
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
